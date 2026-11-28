@@ -1,8 +1,8 @@
 {
  "dalgo": {
-  "commit": "56b804de624ade79efdc3d61970da7ac7562dc68",
+  "commit": "b9d5299e8710b0ce2c3fe004d20bba6e936a4126",
   "module": "github.com/dal-go/dalgo",
-  "version": "v0.95.2"
+  "version": "v0.104.0"
  },
  "results": {
   "01 saved per-capita fixture (desc, tie, div-by-zero)": {
